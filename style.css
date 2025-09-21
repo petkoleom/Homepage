@@ -1,0 +1,175 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  justify-content: stretch;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-size: 25px;
+  color: white;
+  background-color: rgb(24, 37, 71);
+  padding: 10px 100px 80px;
+  gap: 40px;
+}
+
+.logoandlinks {
+  display: flex;
+  justify-content: center;
+  gap: 350px;
+}
+
+.logo {
+  text-align: left;
+}
+
+.header-links {
+  display: flex;
+  gap: 30px;
+  list-style-type: none;
+  font-size: 13px;
+}
+
+.header a {
+  text-decoration: none;
+  color: lightgrey;
+}
+
+.titlecard {
+  background-color: rgb(24, 37, 71);
+  display: flex;
+  justify-content: center;
+  gap: 150px;
+}
+
+.titlecard .text {
+  color: white;
+  font-size: 30px;
+  max-width: 330px;
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+  align-items: baseline;
+}
+
+.titlecard .subtext {
+  font-size: 14px;
+  color: lightgrey;
+}
+
+.titlecard button {
+  background-color: rgb(32, 116, 184);
+  min-width: 100px;
+  color: white;
+  border: 0px;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  padding: 40px 0px;
+  gap: 100px;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+}
+
+.info .title {
+  font-size: 26px;
+  font-weight: 600;
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+.infoboxes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+.infoboxes div {
+  text-align: center;
+  max-width: 150px;
+  color: grey;
+  font-size: 12px;
+}
+
+.infoboxes img {
+  width: 150px;
+  height: 150px;
+  border-radius: 10px;
+}
+
+.quote {
+  background-color: lightgrey;
+  padding: 50px 0px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.quote p {
+  max-width: 600px;
+  font-size: 30px;
+  font-weight: 350;
+}
+
+.quote .author {
+  text-align: right;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.signup {
+  display: flex;
+  justify-content: center;
+}
+
+.signup .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-width: 600px;
+  max-width: 800px;
+  background-color: rgb(65, 131, 253);
+  color: white;
+  font-size: 14px;
+  padding: 40px 100px;
+  border-radius: 10px;
+}
+
+.container .text .title {
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.signup button {
+  align-self: center;
+  max-height: fit-content;
+  min-width: fit-content;
+  padding: 5px 20px;
+  color: white;
+  border: 2px solid white;
+  border-radius: 5px;
+  background-color: rgb(65, 131, 253);
+}
+
+.footer {
+  background-color: rgb(24, 37, 71);
+  padding: 30px 0px;
+  text-align: center;
+  color: white;
+}
